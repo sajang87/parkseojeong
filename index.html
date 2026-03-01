@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>나의 리더십 페르소나 테스트</title>
+  <link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  </head>
+
+  <body>
+
+    <div id="pg_intro" class="page active">
+      <div class="ihero">
+        <div class="ibadge"><span class="idot"></span>ROK ARMY · 리더십 유형 분석</div>
+        <h1 class="ititle">나의 리더십<br><b>페르소나 테스트</b></h1>
+        <p class="isub">20가지 실전 시나리오로 분석하는 나의 리더십 유형</p>
+        <p class="isub2">ARMY MBTI로 나의 군인 DNA를 발견하세요</p>
+        <button class="btnstart" id="btnStart">테스트 시작하기 →</button>
+      </div>
+    </div>
+
+    <div id="pg_quiz" class="page">
+      <div class="qtop">
+        <div class="qtopinner">
+          <div class="qtoprow"><span class="qnlbl" id="qLbl">시나리오 1 / 20</span><span class="qpct" id="qPct">0%</span>
+          </div>
+          <div class="qaxrow" id="qAxRow"></div>
+          <div class="pbar">
+            <div class="pfill" id="pFill"></div>
+          </div>
+        </div>
+      </div>
+      <div class="qwrap">
+        <div id="qWrap"></div>
+      </div>
+    </div>
+
+    <div id="pg_result" class="page">
+      <div class="celebrate" id="celebrate"></div>
+      <div class="rhero">
+        <div class="rblbl">🔍 분석 완료 · 나의 리더십 유형 코드</div>
+        <span class="remo" id="rEmo">🎖️</span>
+        <div class="rcode" id="rCode">----</div>
+        <div class="rnm" id="rNm"></div>
+        <div class="rsb" id="rSb"></div>
+      </div>
+      <div class="rbody">
+        <div class="rsec">
+          <div class="rsect">📊 나의 4축 성향 분석</div>
+          <div class="abars" id="rBars"></div>
+        </div>
+        <div class="rsec">
+          <div class="rsect">💪 나의 핵심 강점</div>
+          <div class="tlist" id="rTraits"></div>
+        </div>
+        <div class="rsec">
+          <div class="rsect">🚀 육군 간부 비전</div>
+          <div class="vcard" id="rVision"></div>
+        </div>
+        <div class="rsec">
+          <div class="rsect">🏅 추천 병과</div>
+          <div class="cgrid" id="rCorps"></div>
+        </div>
+        <div class="rsec">
+          <div class="rsect">🤝 궁합 유형</div>
+          <div class="kgrid" id="rKomp"></div>
+        </div>
+        <button class="btnretry" id="btnRetry">🔄 다시 테스트하기</button>
+        <button class="btnshare" id="btnShare">📋 결과 복사하기</button>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+
+</html>
